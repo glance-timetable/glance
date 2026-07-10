@@ -1,0 +1,15 @@
+{
+  "short_name": "Glance",
+  "name": "Glance",
+  "icons": [
+    {
+      "src": "glance.png",
+      "type": "image/png",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#F4556A",
+  "background_color": "#ffffff"
+}
